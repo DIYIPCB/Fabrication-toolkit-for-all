@@ -85,9 +85,9 @@ Uncheck the browser option to export locally without opening the order page. You
 
 The plugin generates standard manufacturing data, but individual manufacturers may require different names, BOM headers or placement rotation conventions. Confirm these requirements before ordering.
 
-- Top paste uses **-F_Paste.GPS**; bottom paste uses **-B_Paste.GBS**.
-- Bottom solder mask uses **.GBS** without the `B_Paste` suffix. Gerber X2 layer attributes distinguish these files.
-- If your manufacturer identifies layers only by extension, rename top/bottom paste files to **.GTP/.GBP**.
+- Top and bottom solder paste use **.GTP** and **.GBP**. Top and bottom solder mask use **.GTS** and **.GBS**.
+- Version 0.1.5 uses these Protel extensions so extension-based viewers can distinguish solder paste from solder mask.
+- After upgrading, use the newly generated Gerber ZIP. Loose files from earlier exports may still be present in a reused output folder.
 - Placement coordinates use millimetres, the KiCad auxiliary origin, X right and Y up. Rotation follows KiCad's native counterclockwise convention; bottom-side coordinates are not mirrored.
 - An LCSC column supports component identification, but a manufacturer-specific BOM or CPL conversion may still be necessary.
 
